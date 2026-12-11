@@ -1,0 +1,38 @@
+# Node / Expo
+node_modules/
+.expo/
+dist/
+npm-debug.*
+
+# Android / Gradle
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+.cxx/
+*.apk
+*.aab
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Video demo (upload YouTube/Drive, không đẩy lên GitHub)
+video/
+
+# Thư mục thừa (bị khoá, xoá sau khi khởi động lại máy)
+flutter_counter/
+
+# Cấu hình Claude Code cục bộ
+.claude/
