@@ -280,7 +280,7 @@ export default function App() {
 ## 8. Trả lời câu hỏi
 
 ### Framework nào dễ cài đặt nhất? Dễ lập trình nhất?
-_(Nháp – hãy sửa lại theo cảm nhận của bạn)_
+
 
 - **Dễ cài đặt nhất:** **Jetpack Compose**, vì dùng lại toàn bộ Android Studio + Android SDK từ Lab 01, tạo project là build được ngay. Trong các framework phải cài mới, **React Native (Expo)** dễ hơn: máy đã có Node.js, `npx expo-doctor` báo 20/20 ngay lần đầu; còn Flutter phải tải SDK, thêm PATH, cài Command-line Tools và chờ build Android lần đầu khá lâu.
 - **Dễ lập trình nhất:** **Flutter**. Toàn bộ giao diện và logic nằm trong `lib/main.dart`, widget Material có sẵn (`FilledButton`, `OutlinedButton`, `GestureDetector`) nên không phải tự viết style như React Native; chỉ cần `setState()` là UI cập nhật, và Hot Reload giữ nguyên giá trị bộ đếm khi sửa giao diện.
@@ -292,7 +292,7 @@ Xem chi tiết ở [mục 6](#6-lỗi-gặp-phải-và-cách-khắc-phục). Tó
 - **`flutter run` tự thoát / lỗi biên dịch khi attach** → `flutter clean`.
 
 ### Bạn chọn framework nào cho đồ án cuối kỳ? Vì sao?
-_(Nháp – hãy sửa lại theo lựa chọn của bạn)_
+
 
 Em chọn **Flutter** vì:
 1. **Một mã nguồn chạy nhiều nền tảng**: `flutter doctor` trên máy em đã sẵn sàng cho Android, Web (Chrome) và có thể thêm Windows.
